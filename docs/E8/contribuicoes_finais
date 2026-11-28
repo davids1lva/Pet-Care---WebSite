@@ -1,0 +1,83 @@
+# E8 — Contribuições Individuais
+
+## Identificação do projeto
+
+- **Projeto:** PetCare — Cuidados e Serviços para Animais de Estimação
+- **Unidade Curricular:** Programação Web — Cliente
+- **Curso:** Licenciatura em Engenharia Informática
+- **Instituição:** ISLA Gaia
+- **Etapa:** E8 — Entrega Final
+
+## 1. David Silva — 22606172
+
+Principal responsável pela integração, desenvolvimento e consolidação da versão final do website PetCare, com participação transversal nas diferentes áreas técnicas e documentais do projeto.
+
+### Principais contribuições
+
+- Participação ativa no desenvolvimento e aperfeiçoamento das três funcionalidades JavaScript obrigatórias.
+- Integração e revisão do código desenvolvido pelos restantes elementos do grupo.
+- Reformulação da comparação das três frameworks CSS, tendo em consideração o feedback recebido na apresentação da E7.
+- Desenvolvimento e aperfeiçoamento da validação do formulário de contacto.
+- Correção do comportamento responsivo do filtro da galeria.
+- Aperfeiçoamento da versão noturna e da sua integração no menu de navegação.
+- Melhoria do design, da usabilidade e da acessibilidade do website.
+- Personalização dos cartões da equipa e dos respetivos efeitos de animação.
+- Configuração do alojamento InfinityFree e publicação do website num URL público.
+- Identificação e resolução de problemas de funcionamento após a publicação.
+- Realização das validações HTML e CSS através dos validadores W3C.
+- Realização das auditorias Lighthouse em todas as páginas do website.
+- Testes de funcionamento em computador e em dispositivos móveis reais.
+- Recolha e organização das evidências da E8.
+- Revisão do artigo académico e preparação da documentação final.
+- Integração e revisão global dos ficheiros para a entrega final.
+
+## 2. Diogo Barbosa — 22604476
+
+Responsável pelo desenvolvimento do componente W3.CSS e pela implementação de funcionalidades JavaScript.
+
+### Principais contribuições
+
+- Desenvolvimento do ficheiro `comparacao/w3.html`.
+- Personalização do componente W3.CSS através do ficheiro `comparacao/w3-custom.css`.
+- Desenvolvimento do ficheiro `petcare.js`, que integra a validação do formulário, o filtro da galeria, o alternador de tema e o menu móvel.
+
+## 3. Diogo Silva — 22605781
+
+Responsável pelo desenvolvimento da folha de estilos da E8 e pela implementação do componente Foundation.
+
+### Principais contribuições
+
+- Desenvolvimento do ficheiro `e8.css`.
+- Estilização das funcionalidades introduzidas na E8.
+- Desenvolvimento do ficheiro `comparacao/foundation.html`.
+- Personalização do componente Foundation através do ficheiro `comparacao/foundation-custom.css`.
+
+## 4. Rafael Guimarães — 22604812
+
+Responsável pelo desenvolvimento dos estilos comuns aos exemplos da comparação e pela implementação e personalização dos componentes Bootstrap.
+
+### Principais contribuições
+
+- Desenvolvimento do ficheiro `comparacao/demo.css`.
+- Desenvolvimento do ficheiro `comparacao/bootstrap.html`.
+- Personalização do componente Bootstrap através do ficheiro `comparacao/bootstrap-custom.css`.
+- Personalização dos componentes Bootstrap utilizados no website.
+
+## 5. Resumo das contribuições
+
+| Elemento | Principais responsabilidades |
+|---|---|
+| David Silva | Desenvolvimento transversal, integração técnica, correções, acessibilidade, testes, alojamento, publicação e documentação final |
+| Diogo Barbosa | W3.CSS e desenvolvimento JavaScript |
+| Diogo Silva | Folha de estilos E8 e Foundation |
+| Rafael Guimarães | Estilos comuns da comparação e Bootstrap |
+
+## 6. Considerações finais
+
+A distribuição de tarefas permitiu que cada elemento contribuísse para áreas específicas do projeto.
+
+O trabalho desenvolvido permitiu consolidar as etapas anteriores, corrigir os problemas identificados durante a apresentação da E7 e implementar os requisitos técnicos da E8, culminando na publicação do website e na realização das respetivas validações e auditorias.
+
+---
+
+**PetCare — ISLA Gaia | Programação Web — Cliente | E8 | 2026**
