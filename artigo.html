@@ -13,8 +13,15 @@
         <link href="style.css" rel="stylesheet">
         <!-- Personalizações do projeto -->
         <link href="bootstrap-custom.css" rel="stylesheet">
-    <link rel="stylesheet" href="e8.css?v=7">
-<script src="petcare.js?v=3" defer></script>
+    <link rel="stylesheet" href="e8.css?v=12">
+<script src="petcare.js?v=12" defer></script>
+<style>
+.pagina-artigo figure {max-width:700px;margin:1.5rem auto;text-align:center;}
+.pagina-artigo figure img {display:block;max-width:100%;height:auto;margin:auto;border-radius:6px;}
+.pagina-artigo figcaption {font-size:.9rem;font-style:italic;margin-top:.8rem;}
+.pagina-artigo pre {white-space:pre-wrap;overflow-wrap:anywhere;}
+.pagina-artigo .artigo-pdf {margin-top:1rem;}
+</style>
 </head>
     <body>
         <header class="cabecalho-site">
@@ -47,175 +54,128 @@
             </nav>
         <button type="button" id="tema" aria-pressed="false" hidden>Versão noturna</button>
 </header>
-        <main class="pagina-artigo">
-            <article>
-                <header class="cabecalho-pagina">
-                    <h1>Inteligência Artificial no apoio à acessibilidade Web</h1>
-                    <p>Artigo desenvolvido no âmbito da unidade curricular de Programação Web — Cliente.</p>
-                </header>
-                <section aria-labelledby="tema-artigo">
-                    <h2 id="tema-artigo">Tema e questão orientadora</h2>
-                    <p><strong>Tema:</strong> Utilização da Inteligência Artificial como apoio à identificação e melhoria da acessibilidade Web.</p>
-                    <p>
-                        <strong>Questão orientadora:</strong>
-                        Como pode a Inteligência Artificial ajudar a identificar problemas de acessibilidade em websites?
-                    </p>
-                </section>
-                <nav aria-label="Índice do artigo">
-                    <h2>Índice do artigo</h2>
-                    <ol>
-                        <li><a href="#introducao">Introdução e conceitos fundamentais</a></li>
-                        <li><a href="#aplicacoes">Aplicações da IA na acessibilidade Web</a></li>
-                        <li><a href="#experiencia-ia">Experiência prática com o Gemini</a></li>
-                        <li><a href="#limites">Limitações, riscos e supervisão humana</a></li>
-                        <li><a href="#conclusoes">Conclusões finais</a></li>
-                        <li><a href="#referencias">Referências</a></li>
-                        <li><a href="#declaracao-ia">Declaração de Uso de Inteligência Artificial</a></li>
-                    </ol>
-                </nav>
-                <section id="introducao">
-                    <h2>1. Introdução e conceitos fundamentais</h2>
-                    <p>Uma página acessível permite que pessoas com diferentes capacidades consultem os seus conteúdos e utilizem os seus serviços. No PetCare, uma pessoa que navega com o teclado precisa de conseguir chegar à ligação «Fazer marcação» e perceber quando esta recebe o foco. Para quem utiliza um leitor de ecrã, um texto alternativo pode comunicar a informação relevante de uma fotografia da galeria.</p>
-                    <p>As Diretrizes de Acessibilidade para Conteúdo Web (WCAG 2.2) fornecem critérios para avaliar aspetos como as alternativas textuais, o contraste e a utilização por teclado. Este artigo centra-se nas alternativas textuais e analisa as sugestões do Gemini para cinco imagens do PetCare.</p>
-                </section>
-                <section id="aplicacoes">
-                    <h2>2. Aplicações da IA na acessibilidade Web</h2>
-                    <p>A Inteligência Artificial pode apoiar diferentes tarefas relacionadas com a acessibilidade de conteúdos digitais. Entre os exemplos possíveis encontram-se a criação de sugestões de texto alternativo para imagens, a geração de legendas e transcrições e o apoio à análise de conteúdos e interfaces.</p>
-                    <p>Estas ferramentas podem ajudar a identificar aspetos que merecem revisão, mas os seus resultados dependem do contexto e podem conter erros ou omissões. Por esse motivo, as sugestões devem ser verificadas por pessoas e complementadas por métodos de avaliação de acessibilidade.</p>
-                </section>
-                <section id="experiencia-ia" aria-labelledby="titulo-experiencia-ia">
-                    <h2 id="titulo-experiencia-ia">3. Experiência prática com o Gemini</h2>
-                    <p>Para explorar uma aplicação concreta da Inteligência Artificial na acessibilidade Web, foi realizada uma experiência com o Gemini. Foram submetidas cinco imagens relacionadas com o website PetCare, utilizando o mesmo pedido para solicitar uma descrição visual, uma proposta de texto alternativo (atributo <code>alt</code>) e uma justificação.</p>
-                    <p>As respostas foram analisadas segundo cinco critérios: precisão, clareza, objetividade, adequação ao contexto PetCare e utilidade potencial para a acessibilidade. Cada critério foi classificado numa escala de 1 a 5. As pontuações representam uma avaliação crítica realizada no âmbito do trabalho, não uma validação automática de conformidade com as WCAG.</p>
-                    <div class="tabela-responsiva">
-                        <table class="table table-striped">
-                            <caption>Resumo da avaliação das sugestões de texto alternativo produzidas pelo Gemini</caption>
-                            <thead>
-                                <tr>
-                                    <th scope="col">Imagem analisada</th>
-                                    <th scope="col">Texto alternativo sugerido</th>
-                                    <th scope="col">Média</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <th scope="row">Homem com colete PetCare</th>
-                                    <td>Homem sorridente vestido com um polo preto e um colete com o símbolo de uma pata no peito.</td>
-                                    <td>5,0/5</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Gato no arranhador</th>
-                                    <td>Gato de pelo comprido deitado na plataforma superior de um arranhador junto a uma janela.</td>
-                                    <td>5,0/5</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Cão dourado no relvado</th>
-                                    <td>Cão de pelo dourado a avançar num relvado exterior vedado com outro cão ao fundo.</td>
-                                    <td>4,8/5</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Tosquia de um cão</th>
-                                    <td>Pessoa com avental vermelho a aparar o pelo de cão castanho-dourado com tesoura e pente.</td>
-                                    <td>5,0/5</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Passeio de três cães</th>
-                                    <td>Mulher a passear três cães com trela num trilho de parque arborizado.</td>
-                                    <td>5,0/5</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <p>A média global atribuída às cinco respostas foi de 4,96 em 5. As sugestões foram, em geral, concisas e identificaram os elementos principais das imagens. No caso do cão no relvado, a descrição do movimento foi considerada um pouco genérica, pelo que a pontuação de precisão foi ligeiramente inferior.</p>
-                    <p>A experiência demonstra que a IA pode acelerar a elaboração de propostas de texto alternativo, mas não decide necessariamente qual a informação mais importante para cada página. A pessoa responsável pelo website deve confirmar se a imagem é informativa ou decorativa, rever a descrição e escolher o texto final. A documentação dos pedidos, respostas e grelha de avaliação encontra-se no <a href="docs/E7/experiencia-ia/relat%C3%B3rio-experiencia-ia.md">registo da experiência da E7</a>.</p>
-                </section>
-                <section id="limites">
-                    <h2>4. Limitações, riscos e supervisão humana</h2>
-                    <p>A IA pode produzir descrições incorretas, genéricas ou demasiado extensas. Também pode dar destaque a detalhes visuais que não são relevantes para a finalidade da página. A escolha de um texto alternativo depende do contexto em que a imagem é utilizada, pelo que não deve ser feita apenas com base na análise visual automática.</p>
-                    <p>Assim, os resultados gerados devem ser revistos por uma pessoa e complementados com testes e ferramentas de avaliação de acessibilidade. A utilização de IA constitui um apoio ao processo, não uma garantia de que um website cumpre os requisitos de acessibilidade.</p>
-                </section>
-                <section id="conclusoes">
-                    <h2>5. Conclusões finais</h2>
-                    <p>Nas cinco imagens do PetCare, o Gemini identificou os elementos principais e produziu sugestões de texto alternativo com uma média de 4,96 em 5 na grelha do grupo. A fotografia do cão no relvado ilustra o valor da revisão humana: a descrição indicava que o cão avançava, mas caracterizava o movimento de forma genérica.</p>
-                    <p>Para o PetCare, a aplicação mais útil da IA foi fornecer uma primeira descrição que a equipa pôde comparar com a fotografia e adaptar à finalidade da página. O estudo avaliou a qualidade dessas cinco sugestões. Uma avaliação mais ampla do sítio exige também verificar a navegação por teclado, a leitura dos conteúdos com tecnologias de apoio e o contraste.</p>
-                </section>
-                <section id="referencias">
-                    <h2>6. Referências</h2>
-                    <p> Fontes consultadas para o artigo. Consulta dos endereços: <time datetime="2026-10-28">28/10/2026</time> . </p>
-                    <ol>
-                        <li>
-                            W3C.
-                            <cite>Web Content Accessibility Guidelines (WCAG) 2.2</cite>
-                            .
-                            <a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a>
-                            . Acesso em 28/10/2026.
-                        </li>
-                        <li>
-                            W3C WAI.
-                            <cite>Introduction to Web Accessibility</cite>
-                            .
-                            <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">https://www.w3.org/WAI/fundamentals/accessibility-intro/</a>
-                            . Acesso em 28/10/2026.
-                        </li>
-                        <li>
-                            W3C WAI.
-                            <cite>Evaluating Web Accessibility Overview</cite>
-                            .
-                            <a href="https://www.w3.org/WAI/test-evaluate/">https://www.w3.org/WAI/test-evaluate/</a>
-                            . Acesso em 28/10/2026.
-                        </li>
-                        <li>
-                            EXAME.
-                            <cite>Como a IA dá um toque na acessibilidade digital</cite>
-                            .
-                            <a href="https://exame.com/tecnologia/como-a-ia-da-um-toque-na-acessibilidade-digital/">https://exame.com/tecnologia/como-a-ia-da-um-toque-na-acessibilidade-digital/</a>
-                            . Acesso em 28/10/2026.
-                        </li>
-                        <li>
-                            Softway.
-                            <cite>Acessibilidade digital: como a Inteligência Artificial está a tornar a Web mais inclusiva</cite>
-                            .
-                            <a href="https://www.softway.pt/blog/acessibilidade-digital-como-a-inteligencia-artificial-esta-a-tornar-a-web-mais-inclusiva/1544/">
-                                https://www.softway.pt/blog/acessibilidade-digital-como-a-inteligencia-artificial-esta-a-tornar-a-web-mais-inclusiva/1544/
-                            </a>
-                            . Acesso em 28/10/2026.
-                        </li>
-                        <li>
-                            W3C.
-                            <cite>Accessibility of Machine Learning and Generative AI</cite>
-                            (rascunho técnico).
-                            <a href="https://w3c.github.io/ai-accessibility/">https://w3c.github.io/ai-accessibility/</a>
-                            . Acesso em 28/10/2026.
-                        </li>
-                    </ol>
-                </section>
-            <section id="declaracao-ia">
-            <h2>7. Declaração de Uso de Inteligência Artificial</h2>
-
-            <p>
-                No âmbito da elaboração do presente artigo e do desenvolvimento 
-                do projeto associado na unidade curricular de 
-                <strong>Programação Web — Cliente</strong> (Licenciatura em 
-                Engenharia Informática, ISLA — Instituto Politécnico de Gestão 
-                e Tecnologia), os autores declaram que utilizaram ferramentas 
-                de Inteligência Artificial generativa — nomeadamente 
-                <strong>ChatGPT</strong> (OpenAI) e <strong>Gemini</strong> 
-                (Google) — exclusivamente como apoio complementar à obtenção 
-                e organização de informação, clarificação de conceitos técnicos, 
-                revisão linguística e exploração de exemplos práticos no âmbito 
-                da experiência descrita no trabalho.
-            </p>
-
-            <p>
-                Todas as informações obtidas foram criticamente analisadas, 
-                validadas face a fontes científicas e técnicas de referência 
-                (como as diretrizes do W3C/WCAG) e adaptadas pelos autores, 
-                que assumem integralmente a responsabilidade científica, técnica 
-                e académica pelo conteúdo final apresentado.
-            </p>
-        </section>
-            </article>
-        </main>
+        <main class="pagina-artigo"><article><header class="cabecalho-pagina"><h1>O Papel da Inteligência Artificial na Avaliação da Acessibilidade Web</h1><p>Artigo desenvolvido no âmbito da unidade curricular de Programação Web — Cliente.</p><p class="artigo-pdf"><a class="btn btn-primary" href="docs/E8/artigo-final.pdf" download>Descarregar artigo completo (PDF)</a></p></header><nav aria-label="Índice do artigo"><h2>Índice do artigo</h2><ol><li><a href="#sec-resumo">Resumo</a></li><li><a href="#sec-1-introdu-o">1. Introdução</a></li><li><a href="#sec-2-acessibilidade-web-e-wcag">2. Acessibilidade Web e WCAG</a></li><li><a href="#sec-3-avalia-o-da-acessibilidade-web">3. Avaliação da acessibilidade Web</a></li><li><a href="#sec-4-intelig-ncia-artificial-na-identifica-o-de-problemas">4. Inteligência Artificial na identificação de problemas</a></li><li><a href="#sec-5-experi-ncia-pr-tica-com-o-gemini">5. Experiência Prática com o Gemini</a></li><li><a href="#sec-6-limita-es-da-ia">6. Limitações da IA</a></li><li><a href="#sec-7-conclus-o">7. Conclusão</a></li><li><a href="#sec-declara-o-de-uso-de-intelig-ncia-artificial">Declaração de Uso de Inteligência Artificial</a></li><li><a href="#sec-8-refer-ncias-e-bibliografia">8. Referências e Bibliografia</a></li><li><a href="#sec-registo-de-prompts-utilizados">Registo de Prompts Utilizados</a></li></ol></nav><section id="sec-resumo">
+<h2>Resumo</h2>
+<p>A acessibilidade Web determina se as pessoas com deficiência conseguem aceder à informação e aos serviços disponibilizados em websites. A sua avaliação é feita, tradicionalmente, com ferramentas automáticas baseadas em regras e com verificações manuais, e a Inteligência Artificial (IA) tem vindo a ser usada como apoio a essa análise. Este artigo analisa de que forma a IA pode apoiar a identificação de problemas de acessibilidade em websites. Apresentam-se o conceito de acessibilidade Web e as Diretrizes de Acessibilidade para o Conteúdo Web (WCAG), descreve-se a avaliação automática e manual e examinam-se aplicações concretas da IA, nomeadamente na análise de imagens e de código HTML.</p>
+</section>
+<section id="sec-1-introdu-o">
+<h2>1. Introdução</h2>
+<h3 id="sec-1-1-enquadramento">1.1. Enquadramento</h3>
+<p>Hoje, grande parte do acesso à informação e aos serviços faz-se através de websites. Consultar notícias, marcar uma consulta, pagar impostos, estudar ou candidatar-se a um emprego são tarefas que dependem, cada vez mais, de páginas Web. Quando um website está mal construído, essas tarefas deixam de ser simples inconvenientes e passam a ser obstáculos reais.</p>
+<p>As pessoas com deficiência são as mais afetadas por esses obstáculos. Uma pessoa cega que usa um leitor de ecrã não consegue perceber uma imagem sem descrição alternativa; uma pessoa com baixa visão pode não conseguir ler texto com contraste insuficiente; quem não pode usar o rato depende de uma navegação completa por teclado; e uma pessoa com dificuldades cognitivas pode perder-se em páginas com estrutura confusa. Estes problemas não afetam apenas um pequeno grupo: também prejudicam, por exemplo, pessoas idosas, utilizadores com limitações temporárias ou quem acede a partir de um telemóvel sob luz solar intensa.</p>
+<p>Por isso, identificar e corrigir problemas de acessibilidade é uma parte essencial do desenvolvimento Web, e não um passo opcional no final do projeto. Quanto mais cedo os problemas são detetados, mais simples e barata é a sua correção.</p>
+<p>Nos últimos anos, a Inteligência Artificial (IA) passou a ser usada como apoio à análise de websites. Existem modelos capazes de interpretar imagens e propor descrições, assistentes que leem código HTML e sugerem melhorias, e ferramentas que explicam avisos técnicos em linguagem mais acessível. Esta utilização crescente levanta uma pergunta prática: até que ponto a IA ajuda, de facto, a encontrar problemas de acessibilidade e em que situações é necessário continuar a recorrer a pessoas?</p>
+<h3 id="sec-1-2-objetivo">1.2. Objetivo</h3>
+<p>Este artigo procura compreender de que forma a Inteligência Artificial pode apoiar a identificação de problemas de acessibilidade em websites, analisando as suas aplicações e principais limitações. A questão orientadora é: como pode a Inteligência Artificial ajudar a identificar problemas de acessibilidade em websites?</p>
+<p>O foco está na identificação de problemas. Ficam fora do âmbito a criação de websites com IA, as restantes aplicações da IA e a avaliação completa da conformidade com as normas.</p>
+<h3 id="sec-1-3-organiza-o-do-artigo">1.3. Organização do Artigo</h3>
+<p>O artigo está organizado da seguinte forma: a secção 2 apresenta o conceito de acessibilidade Web e as WCAG; a secção 3 descreve como os problemas são identificados atualmente; a secção 4 analisa aplicações concretas da IA; a secção 5 discute as suas limitações; e a secção 6 apresenta a conclusão.</p>
+</section>
+<section id="sec-2-acessibilidade-web-e-wcag">
+<h2>2. Acessibilidade Web e WCAG</h2>
+<p>A acessibilidade Web significa que os websites, as ferramentas e as tecnologias são concebidos e desenvolvidos de modo que as pessoas com deficiência os possam usar. Mais concretamente, essas pessoas devem conseguir percecionar, compreender, navegar e interagir com a Web, bem como contribuir para ela (W3C, s.d.-a). Uma Web acessível beneficia também outros utilizadores, como pessoas idosas ou pessoas com limitações temporárias.</p>
+<h3 id="sec-2-1-exemplos-de-barreiras">2.1. Exemplos de barreiras</h3>
+<p>As barreiras de acessibilidade surgem quando um conteúdo ou uma funcionalidade depende de uma única forma de perceção ou de interação. Alguns exemplos frequentes são:</p>
+<ul><li>Imagens sem descrições adequadas. Sem texto alternativo útil, um utilizador de leitor de ecrã não tem acesso à informação que a imagem transmite.</li><li>Contraste insuficiente. Texto com pouca diferença de cor em relação ao fundo é difícil ou impossível de ler para pessoas com baixa visão ou daltonismo.</li><li>Formulários sem etiquetas. Se um campo não está associado a uma etiqueta, o leitor de ecrã pode anunciá-lo apenas como “campo de edição”, sem indicar o que se pretende que seja preenchido.</li><li>Navegação difícil por teclado. Menus, botões ou janelas que só funcionam com o rato excluem quem não o consegue usar, e a ausência de um indicador de foco visível impede o utilizador de saber onde se encontra na página.</li></ul>
+<h3 id="sec-2-2-o-w3c-e-as-wcag">2.2. O W3C e as WCAG</h3>
+<p>O World Wide Web Consortium (W3C) é a organização internacional que desenvolve os padrões da Web. No âmbito da sua Web Accessibility Initiative (WAI), publica as Diretrizes de Acessibilidade para o Conteúdo Web (Web Content Accessibility Guidelines, WCAG), que são a principal referência internacional na área. A versão mais recente é a WCAG 2.2, publicada como Recomendação do W3C em outubro de 2023 (W3C, 2023).</p>
+<p>As WCAG organizam-se em quatro princípios, frequentemente designados pela sigla inglesa POUR. Para ser acessível, o conteúdo deve ser:</p>
+<ul><li>Percetível: a informação e os componentes da interface têm de ser apresentados de forma que os utilizadores a possam percecionar (por exemplo, alternativas em texto para imagens e contraste adequado).</li><li>Operável: a interface e a navegação têm de poder ser usadas por diferentes meios, incluindo apenas o teclado.</li><li>Compreensível: a informação e o funcionamento da interface têm de ser claros e previsíveis, com instruções e mensagens de erro úteis.</li><li>Robusto: o conteúdo tem de ser interpretável por uma grande variedade de agentes de utilizador, incluindo tecnologias de apoio, o que depende, em grande parte, de um código HTML bem estruturado.</li></ul>
+<p>Sob cada princípio, as WCAG definem diretrizes e critérios de sucesso testáveis, classificados em três níveis de conformidade: A, AA e AAA. O nível AA é o que mais frequentemente é exigido ou recomendado como objetivo. Um exemplo é o critério 1.1.1, “Conteúdo não textual”, que exige que imagens com informação tenham uma alternativa em texto equivalente.</p>
+<h3 id="sec-2-3-avaliar-durante-o-desenvolvimento">2.3. Avaliar durante o desenvolvimento</h3>
+<p>A acessibilidade não deve ser verificada apenas no fim do projeto. O W3C recomenda que seja considerada desde o início e avaliada ao longo de todo o desenvolvimento, porque os problemas detetados tarde obrigam a alterar estruturas, componentes e conteúdos já concluídos (W3C, s.d.-a). Esta necessidade de avaliação frequente é um dos motivos pelos quais se procuram ferramentas que acelerem a identificação de problemas, o que conduz à secção seguinte.</p>
+</section>
+<section id="sec-3-avalia-o-da-acessibilidade-web">
+<h2>3. Avaliação da acessibilidade Web</h2>
+<h3 id="sec-3-1-o-que-uma-auditoria-de-acessibilidade">3.1. O que é uma auditoria de acessibilidade</h3>
+<p>Uma auditoria de acessibilidade é um processo de análise de um website, ou de parte dele, para verificar em que medida cumpre critérios de acessibilidade, normalmente as WCAG. O resultado costuma ser um relatório que identifica os problemas encontrados, indica os critérios afetados e propõe correções. Uma auditoria combina, em regra, vários métodos, porque nenhum deles, isolado, é suficiente.</p>
+<h3 id="sec-3-2-avalia-o-autom-tica-e-avalia-o-manual">3.2. Avaliação automática e avaliação manual</h3>
+<p>Na avaliação automática, uma ferramenta analisa o código e a apresentação da página e aplica regras predefinidas. É rápida, repetível e adequada para examinar muitas páginas, mas só consegue verificar o que pode ser expresso através de regras objetivas. Na avaliação manual, uma pessoa inspeciona a página, navega apenas com o teclado, experimenta um leitor de ecrã, amplia o texto e avalia se o conteúdo faz sentido. É mais lenta, mas consegue lidar com aspetos que exigem interpretação. O ideal é combinar as duas abordagens, idealmente com a participação de utilizadores com deficiência.</p>
+<h3 id="sec-3-3-exemplos-de-ferramentas">3.3. Exemplos de ferramentas</h3>
+<p>Entre as ferramentas de avaliação mais usadas encontram-se o Lighthouse, integrado no Chrome, que inclui uma auditoria de acessibilidade; o WAVE, que sinaliza visualmente erros e alertas sobre a própria página; e o axe, da Deque, disponível como extensão de navegador e como biblioteca para testes automatizados. É importante sublinhar que estas ferramentas são ferramentas de avaliação de acessibilidade baseadas em regras, e não ferramentas de inteligência artificial. Neste artigo servem de contexto e de termo de comparação para perceber o que a IA acrescenta.</p>
+<h3 id="sec-3-4-o-que-as-ferramentas-conseguem-e-n-o-conseguem-identificar">3.4. O que as ferramentas conseguem e não conseguem identificar</h3>
+<p>As ferramentas automáticas são eficazes em verificações objetivas, como detetar uma imagem sem atributo alt, um campo de formulário sem etiqueta associada, um valor de contraste abaixo do mínimo ou um atributo de idioma em falta. Já não conseguem avaliar se uma descrição de imagem é realmente adequada ao contexto, se a ordem de leitura faz sentido, se os textos das ligações são compreensíveis ou se uma interface é de facto utilizável com um leitor de ecrã. A Tabela 1 resume esta diferença.</p>
+<div class="table-responsive"><table class="table table-striped"><caption>Tabela 1 – Exemplos de verificações automáticas e de verificações que exigem avaliação humana</caption><thead><tr><th scope="col">Pode ser identificado automaticamente</th><th scope="col">Precisa de avaliação humana</th></tr></thead><tbody><tr><th scope="row">Imagem sem atributo alt</th><td>O texto alternativo descreve corretamente a imagem e a sua função na página?</td></tr><tr><th scope="row">Campo de formulário sem etiqueta associada</th><td>A etiqueta é clara e compreensível para quem preenche o formulário?</td></tr><tr><th scope="row">Contraste de cor abaixo do mínimo exigido</th><td>O conteúdo transmite informação apenas através da cor?</td></tr><tr><th scope="row">Documento sem idioma definido</th><td>A ordem de leitura e a navegação são lógicas e previsíveis?</td></tr><tr><th scope="row">Níveis de título saltados (por exemplo, de h1 para h4)</th><td>Os títulos descrevem bem o conteúdo de cada secção?</td></tr></tbody></table></div>
+<p>O próprio W3C esclarece que nenhuma ferramenta, por si só, consegue determinar completamente se um website é acessível (W3C, s.d.-b). Esta ideia é central para o restante artigo, pois levanta a questão de saber se a IA consegue ir além das verificações por regras e apoiar também parte do trabalho que hoje exige intervenção humana.</p>
+</section>
+<section id="sec-4-intelig-ncia-artificial-na-identifica-o-de-problemas">
+<h2>4. Inteligência Artificial na identificação de problemas</h2>
+<p>Nesta secção analisam-se três formas como a IA pode apoiar a identificação de problemas de acessibilidade: na análise de imagens, na análise de código HTML e na interpretação de relatórios. O W3C tem vindo a analisar as possibilidades de utilização da aprendizagem automática na avaliação de conteúdos Web, alertando também para questões de fiabilidade (W3C, s.d.-c). Em comum, as três aplicações têm um aspeto: a IA produz sugestões e hipóteses, não verificações definitivas.</p>
+<h3 id="sec-4-1-identifica-o-de-problemas-nas-imagens">4.1. Identificação de problemas nas imagens</h3>
+<p>A deteção de problemas em imagens é uma das áreas onde a IA mais se distingue das ferramentas baseadas em regras. Uma ferramenta como o axe consegue detetar que uma imagem não tem atributo alt, mas não consegue saber o que a imagem mostra. Modelos de IA capazes de interpretar imagens (modelos de visão computacional e modelos multimodais) analisam o conteúdo visual, identificam objetos, pessoas, texto e relações entre elementos, e podem, a partir daí, sugerir uma descrição alternativa.</p>
+<p>Esta capacidade tem dois usos na identificação de problemas. O primeiro é preencher uma falta: quando uma imagem não tem descrição, a IA pode propor um texto inicial que o programador depois revê. O segundo é questionar uma descrição existente: ao comparar o que vê na imagem com o texto alternativo, a IA pode sinalizar incoerências, como um texto alternativo “imagem1.jpg” ou “foto”, ou uma descrição que não corresponde ao conteúdo.</p>
+<p>A qualidade da sugestão varia muito. Uma descrição demasiado genérica cumpre a regra técnica (a imagem passa a ter um alt), mas pode não transmitir a informação que a imagem traz à página. A Tabela 2 apresenta exemplos ilustrativos de descrições genéricas e informativas.</p>
+<div class="table-responsive"><table class="table table-striped"><caption>Tabela 2 – Exemplos ilustrativos de descrições alternativas genéricas e informativas</caption><thead><tr><th scope="col">Imagem</th><th scope="col">Descrição demasiado genérica</th><th scope="col">Descrição mais informativa</th></tr></thead><tbody><tr><th scope="row">Gráfico de barras num relatório</th><td>“Gráfico de barras.”</td><td>“Gráfico de barras com as vendas trimestrais de 2025; o terceiro trimestre é o mais elevado.”</td></tr><tr><th scope="row">Ícone de lupa dentro de uma ligação</th><td>“Lupa.”</td><td>“Pesquisar.”</td></tr><tr><th scope="row">Fotografia de uma equipa numa página institucional</th><td>“Pessoas sentadas à volta de uma mesa.”</td><td>“Equipa de desenvolvimento reunida numa sala, a analisar um protótipo num ecrã.”</td></tr></tbody></table></div>
+<p>O exemplo da lupa mostra que a descrição correta não depende apenas do que se vê, mas da função da imagem na página. Quando a imagem funciona como botão ou ligação, o texto alternativo deve indicar a ação (“Pesquisar”) e não a aparência (“Lupa”). Do mesmo modo, uma imagem puramente decorativa deve ter um alt vazio, para que o leitor de ecrã a ignore, e uma imagem que contém texto deve ter esse texto reproduzido na alternativa. Estas decisões dependem do contexto, que um modelo que só vê a imagem pode não conhecer.</p>
+<p>Por esse motivo, a descrição gerada por IA tem de ser verificada no contexto da página. Isso significa confirmar se o conteúdo descrito está correto, se a informação é relevante para o objetivo da página, se a função da imagem foi considerada e se a descrição não repete o texto que já está junto da imagem. Usada assim, a IA funciona como um apoio que aponta imagens problemáticas e acelera a redação de descrições, mas a decisão final continua a ser humana.</p>
+<h3 id="sec-4-2-an-lise-de-c-digo-html">4.2. Análise de código HTML</h3>
+<p>Outra aplicação possível da IA é a análise do código-fonte. Assistentes baseados em modelos de linguagem conseguem ler um excerto de HTML e comentar aspetos que afetam a acessibilidade, como a falta de etiquetas em campos de formulário, uma hierarquia de títulos incoerente ou elementos interativos construídos de forma inadequada. O utilizador pode colar o código e perguntar, por exemplo, “que problemas de acessibilidade existem neste formulário?”. Considere-se o seguinte excerto:</p>
+<pre><code>&lt;div class="botao" onclick="enviar()"&gt;Enviar&lt;/div&gt;
+&lt;input type="text" placeholder="Email"&gt;</code></pre>
+<p>Um assistente de IA pode assinalar que o primeiro elemento é uma &lt;div&gt; com comportamento de botão, que não é focável por teclado nem reconhecida como botão por um leitor de ecrã, e sugerir a utilização de um elemento &lt;button&gt;. Pode ainda observar que o campo de texto usa apenas um placeholder em vez de uma etiqueta associada, e propor um &lt;label&gt;. São problemas que se relacionam com o princípio Robusto das WCAG, nomeadamente com a necessidade de nome, função e valor dos componentes serem corretamente identificados.</p>
+<p>É importante distinguir este tipo de análise das verificações automáticas baseadas em regras. Uma ferramenta como o axe aplica o mesmo conjunto de regras a cada página e dá sempre o mesmo resultado para o mesmo código; uma sugestão de IA é gerada de forma probabilística, pode variar de uma execução para outra e pode incluir observações que ultrapassam as regras fixas, mas também erros ou omissões.</p>
+<h3 id="sec-4-3-apoio-interpreta-o-de-relat-rios">4.3. Apoio à interpretação de relatórios</h3>
+<p>As auditorias de acessibilidade produzem frequentemente relatórios extensos e técnicos, com dezenas de avisos organizados por critérios de sucesso das WCAG e excertos de código HTML (W3C, s.d.-d). Para equipas com pouca experiência em acessibilidade, interpretar estes resultados e definir prioridades de correção pode ser um processo complexo e demorado (W3C, s.d.-b). Neste contexto, assistentes baseados em modelos de linguagem podem apoiar a leitura e a síntese dos relatórios gerados por ferramentas automáticas como o WAVE, o Lighthouse ou o axe (W3C, s.d.-c).</p>
+<p>Ao receber uma lista de problemas identificados numa auditoria, a IA consegue traduzir mensagens técnicas para linguagem mais clara, agrupar falhas semelhantes — como vários campos de formulário sem etiqueta associada ou botões sem nome acessível — e sugerir uma ordem de prioridade com base no impacto para os utilizadores (W3C, s.d.-c). Além disso, pode propor exemplos concretos de correção em HTML ou CSS ajustados ao código da página analisada.</p>
+<p>Contudo, tal como acontece na análise de imagens e de código-fonte, este apoio não substitui a verificação humana (W3C, s.d.-b). Um modelo de linguagem pode simplificar em excesso um critério técnico, sugerir uma alteração visual que prejudica outros utilizadores ou assumir que um alerta automático corresponde a um erro crítico quando, no contexto real da página, não o é (W3C, s.d.-c). Por isso, os resumos e recomendações gerados pela IA devem ser encarados como um guia inicial de trabalho, sujeito a validação humana antes de qualquer alteração definitiva (W3C, s.d.-b).</p>
+</section>
+<section id="sec-5-experi-ncia-pr-tica-com-o-gemini">
+<h2>5. Experiência Prática com o Gemini</h2>
+<p>Para explorar uma aplicação concreta da Inteligência Artificial na avaliação e melhoria da acessibilidade Web, foi realizada uma experiência prática com o modelo Gemini. No âmbito deste exercício, foram submetidas cinco imagens reais relacionadas com o website PetCare, utilizando o mesmo pedido (prompt) para solicitar uma descrição visual, uma proposta de texto alternativo (atributo alt) e a respetiva justificação.</p>
+<h3 id="sec-5-1-metodologia-e-pedido-utilizado">5.1. Metodologia e pedido utilizado</h3>
+<p>De forma a garantir condições semelhantes para todas as imagens analisadas, foi utilizado o mesmo pedido em cinco interações distintas com o Gemini. Foram definidas instruções específicas para orientar a ferramenta na produção de descrições curtas, objetivas e adequadas ao contexto do website, evitando a introdução de informações que não fossem visualmente identificáveis.</p>
+<p>O pedido utilizado foi o seguinte: “Analisa esta imagem de um website sobre cuidados e serviços para animais de estimação. O objetivo é criar um texto alternativo (atributo alt do HTML) adequado para utilizadores que recorrem a leitores de ecrã. Regras:</p>
+<ul><li>Descreve apenas aquilo que é visualmente identificável.</li><li>Utiliza uma frase curta, clara e objetiva.</li><li>Não comeces com expressões como "Imagem de" ou "Fotografia de".</li><li>Não inventes informações que não estejam visíveis.</li><li>Tem em conta o contexto de um website PetCare.</li><li>Se a imagem for meramente decorativa, indica que poderá ter um atributo alt vazio. Apresenta:</li><li>Uma descrição do que observas.</li><li>O texto alternativo recomendado.</li><li>Uma breve justificação da escolha. “ A utilização de um pedido comum permitiu manter uma abordagem consistente e facilitar a comparação das respostas obtidas.</li></ul>
+<figure><img src="imagens/artigo/figura-1.jpeg" alt="Captura do pedido ao Gemini, transcrito no texto anterior." width="1298" height="743" loading="lazy" class="img-fluid"><figcaption>Figura 1 — Pedido submetido ao Gemini para a geração de um texto alternativo.</figcaption></figure>
+<h3 id="sec-5-2-exemplo-de-aplica-o-pr-tica">5.2. Exemplo de Aplicação Prática</h3>
+<p>Uma das imagens selecionadas para a experiência representa uma mulher a passear três cães num parque arborizado. Esta imagem está relacionada com o serviço de passeios disponibilizado pelo website PetCare.</p>
+<figure><img src="imagens/artigo/figura-2.jpeg" alt="Mulher a passear três cães com trela num parque arborizado." width="1056" height="704" loading="lazy" class="img-fluid"><figcaption>Figura 2 — Imagem do website PetCare submetida à análise do Gemini.</figcaption></figure>
+<p>Após a submissão da imagem e do respetivo pedido, o Gemini apresentou uma descrição detalhada dos elementos observados, uma proposta de texto alternativo e uma justificação da sua escolha.</p>
+<figure><img src="imagens/artigo/figura-3.png" alt="Resposta do Gemini com descrição, texto alternativo e justificação." width="905" height="812" loading="lazy" class="img-fluid"><figcaption>Figura 3 — Resposta apresentada pelo Gemini durante a análise da imagem.</figcaption></figure>
+<p>Neste exemplo, a ferramenta identificou corretamente a atividade representada, o número de animais e o ambiente envolvente, propondo um texto alternativo conciso e adequado ao contexto do website.</p>
+<h3 id="sec-5-3-avalia-o-e-resultados-obtidos">5.3. Avaliação e resultados obtidos</h3>
+<p>As respostas obtidas foram analisadas criticamente segundo cinco critérios: precisão, clareza, objetividade, adequação ao contexto PetCare e utilidade potencial para a acessibilidade, sendo cada critério classificado numa escala de 1 a 5. Importa salientar que estas pontuações representam uma avaliação crítica realizada no âmbito do trabalho, e não uma validação automática de conformidade com as WCAG (W3C, s.d.-b).</p>
+<div class="table-responsive"><table class="table table-striped"><caption>Tabela 3 – Resumo das seugestões de texto alternativo geradas pelo Gemini e a média atríbuida a cada imagem.</caption><thead><tr><th scope="col">Imagem analisada</th><th scope="col">Texto alternativo sugerido</th><th scope="col">Média</th></tr></thead><tbody><tr><th scope="row">Homem com colete PetCare</th><td>Homem sorridente vestido com um polo preto e um colete com o símbolo de uma pata no peito.</td><td>5,0/5</td></tr><tr><th scope="row">Gato no arranhador</th><td>Gato de pelo comprido deitado na plataforma superior de um arranhador junto a uma janela.</td><td>5,0/5</td></tr><tr><th scope="row">Cão dourado no relvado</th><td>Cão de pelo dourado a avançar num relvado exterior vedado com outro cão ao fundo.</td><td>4,8/5</td></tr><tr><th scope="row">Tosquia de um cão</th><td>Pessoa com avental vermelho a aparar o pelo de cão castanho-dourado com tesoura e pente.</td><td>5,0/5</td></tr><tr><th scope="row">Passeio de três cães</th><td>Mulher a passear três cães com trela num trilho de parque arborizado.</td><td>5,0/5</td></tr></tbody></table></div>
+<h3 id="sec-5-4-an-lise-cr-tica-dos-resultados">5.4. Análise Crítica dos resultados</h3>
+<p>A média global atribuída às cinco respostas foi de 4,96 em 5. De um modo geral, as sugestões revelaram-se concisas e identificaram corretamente os elementos visuais principais de cada fotografia. No caso da imagem do cão dourado no relvado, a descrição do movimento foi considerada ligeiramente genérica, motivo pelo qual foi atribuída uma classificação de 4/5 no critério de precisão, resultando numa média de 4,8/5 para essa imagem.</p>
+<figure><img src="imagens/artigo/figura-4.jpeg" alt="Cão dourado a avançar num relvado vedado, com outro cão ao fundo." width="1009" height="672" loading="lazy" class="img-fluid"><figcaption>Figura 4 — Imagem em que foi identificada uma limitação na precisão da descrição gerada pela IA.</figcaption></figure>
+<p>Este exemplo demonstra que, apesar da qualidade global das respostas, podem existir aspetos que beneficiam de uma revisão humana mais detalhada. A experiência evidencia o potencial da Inteligência Artificial para apoiar e agilizar a elaboração de propostas iniciais de texto alternativo. Contudo, não foi realizada uma medição dos tempos de execução que permita quantificar essa vantagem. O modelo não decide por si só qual é a informação mais relevante para cada página específica, pois essa decisão depende do contexto funcional e editorial do website. Cabe sempre à pessoa responsável pelo website confirmar se a imagem desempenha uma função informativa ou meramente decorativa, rever a descrição sugerida e aprovar o texto alternativo final. Os registos completos dos pedidos e das respostas obtidas encontram-se na documentação da experiência prática, disponibilizada no repositório GitHub do projeto PetCare.</p>
+</section>
+<section id="sec-6-limita-es-da-ia">
+<h2>6. Limitações da IA</h2>
+<p>Embora a Inteligência Artificial ofereça apoio útil na identificação preliminar de barreiras de acessibilidade, apresenta limitações importantes que impedem a sua utilização como mecanismo autónomo de validação:</p>
+<ul><li>Falta de compreensão do contexto funcional e editorial: Um modelo pode descrever com precisão o conteúdo visual de uma imagem ou analisar um excerto isolado de HTML, mas não conhece necessariamente o objetivo da página, o público-alvo ou a função de cada elemento na navegação global (W3C, s.d.-c). Por exemplo, uma imagem decorativa deve ter alt="", enquanto uma imagem usada como ligação deve descrever o destino ou a ação, decisão que depende do contexto da interface (W3C, 2023).</li><li>Natureza probabilística e inconsistência das respostas: Ao contrário das ferramentas baseadas em regras fixas, os modelos generativos produzem respostas probabilísticas, podendo apresentar variações entre execuções para o mesmo código ou imagem, omitir problemas relevantes ou gerar explicações aparentemente convincentes mas tecnicamente imprecisas (W3C, s.d.-c).</li><li>Incapacidade de substituir testes reais de interação: A acessibilidade efetiva de um website depende da experiência real de utilização, incluindo a navegação sequencial por teclado, a gestão de foco em janelas modais, o comportamento dinâmico de menus e a leitura fluente por leitores de ecrã (W3C, s.d.-d). A análise estática feita por IA não garante que a interação funciona na prática (W3C, s.d.-b).</li><li>Risco de confiança excessiva e dependência: Assumir que um website está acessível apenas porque um assistente de IA não apontou falhas — ou aplicar automaticamente sugestões sem revisão — pode manter barreiras críticas ou introduzir novos problemas de semântica e de estrutura HTML (W3C, s.d.-c).</li></ul>
+<p>Por estas razões, a IA deve ser integrada como uma ferramenta complementar dentro de um processo mais amplo, combinando verificações automáticas por regras, apoio de IA na revisão preliminar e avaliação manual rigorosa.</p>
+</section>
+<section id="sec-7-conclus-o">
+<h2>7. Conclusão</h2>
+<p>Este artigo procurou responder à questão de saber como pode a Inteligência Artificial ajudar a identificar problemas de acessibilidade em websites. A análise realizada e a experiência prática desenvolvida demonstram que a IA acrescenta valor sobretudo nas tarefas que exigem interpretação preliminar de conteúdo não estruturado — nomeadamente na deteção e sugestão de textos alternativos para imagens, na identificação de falhas semânticas em excertos de código HTML e na síntese de relatórios técnicos de auditoria em linguagem clara.</p>
+<p>Ao mesmo tempo, verifica-se que a IA não substitui nem as ferramentas automáticas determinísticas nem a intervenção humana. Enquanto as ferramentas baseadas em regras garantem verificações objetivas e repetíveis, e a IA acelera a deteção de problemas contextuais e a elaboração de propostas de melhoria, apenas a revisão humana — apoiada por testes com teclado, leitores de ecrã e utilizadores reais — permite confirmar o cumprimento efetivo das WCAG e assegurar uma experiência Web verdadeiramente inclusiva.</p>
+</section>
+<section id="sec-declara-o-de-uso-de-intelig-ncia-artificial">
+<h2>Declaração de Uso de Inteligência Artificial</h2>
+<p>No âmbito da elaboração do presente artigo e do desenvolvimento do projeto associado na unidade curricular de Programação Web — Cliente (Licenciatura em Engenharia Informática, ISLA — Instituto Politécnico de Gestão e Tecnologia), os autores declaram que utilizaram ferramentas de Inteligência Artificial generativa — nomeadamente ChatGPT (OpenAI) e Gemini (Google) — exclusivamente como apoio complementar à obtenção e organização de informação, clarificação de conceitos técnicos, revisão linguística e exploração de exemplos práticos no âmbito da experiência descrita no trabalho.</p>
+<p>Todas as informações obtidas foram criticamente analisadas, validadas face a fontes científicas e técnicas de referência (como as diretrizes do W3C/WCAG) e adaptadas pelos autores, que assumem integralmente a responsabilidade científica, técnica e académica pelo conteúdo final apresentado.</p>
+</section>
+<section id="sec-8-refer-ncias-e-bibliografia">
+<h2>8. Referências e Bibliografia</h2>
+<p>W3C [2023], World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2, 5 de outubro de 2023, <a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a></p>
+<p>W3C [s.d.-a], World Wide Web Consortium, Introduction to Web Accessibility, W3C Web Accessibility Initiative (WAI), <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">https://www.w3.org/WAI/fundamentals/accessibility-intro/</a></p>
+<p>W3C [s.d.-b], World Wide Web Consortium, Selecting Web Accessibility Evaluation Tools, W3C Web Accessibility Initiative (WAI), <a href="https://www.w3.org/WAI/test-evaluate/tools/selecting/">https://www.w3.org/WAI/test-evaluate/tools/selecting/</a></p>
+<p>W3C [s.d.-c], World Wide Web Consortium</p>
+</section>
+<section id="sec-registo-de-prompts-utilizados">
+<h2>Registo de Prompts Utilizados</h2>
+<h3>Prompt 1 (Organização do artigo):</h3>
+<p>"Ajuda-me a estruturar um artigo académico sobre o papel da Inteligência Artificial na avaliação da acessibilidade Web, definindo os tópicos principais desde o enquadramento das WCAG 2.2 até às aplicações práticas e limitações da IA."</p>
+<h3>Prompt 2 (Geração e justificação de alt):</h3>
+<p>"Analisa esta imagem do website PetCare e apresenta: (1) uma descrição objetiva do que observas; (2) uma proposta concisa de texto alternativo (atributo alt) adequada para acessibilidade Web; e (3) uma breve justificação para a escolha feita."</p>
+<h3>Prompt 3 (Limitações e supervisão humana):</h3>
+<p>"Quais são as principais limitações e riscos de utilizar modelos de Inteligência Artificial generativa como ferramenta de apoio à avaliação da acessibilidade Web sem supervisão humana?"</p>
+<h3>Prompt 8 (Revisão académica e citação de fontes):</h3>
+<p>"Revê o rigor técnico e a clareza académica das secções sobre apoio à interpretação de relatórios, limitações da IA e conclusão, garantindo que as afirmações baseadas nas diretrizes do W3C incluem as respetivas referências bibliográficas no final das frases."</p>
+</section></article>
+</main>
         <footer>
             <p>© 2026 PetCare ISLA Gaia. Todos os direitos reservados.</p>
             <p> <a href="contactos.html">Contactos</a> | <a href="acessibilidade.html">Declaração de Acessibilidade</a> </p>
