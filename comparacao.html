@@ -61,19 +61,21 @@
 <section aria-labelledby="tabela-comparativa">
 <h2 id="tabela-comparativa">Tabela comparativa</h2>
 <div class="table-responsive"><table class="table table-striped">
-<caption>Medições do cartão com personalização mínima.</caption>
+<caption>Medições do cartão com personalização mínima e valores de transferência de CSS registados na E7.</caption>
 <thead><tr><th scope="col">Critério</th><th scope="col">Bootstrap</th><th scope="col">Foundation</th><th scope="col">W3.CSS</th></tr></thead>
-<tbody><tr><th scope="row">Linhas HTML do cartão</th><td>7</td><td>5</td><td>5</td></tr>
-<tr><th scope="row">Linhas CSS próprio</th><td>12</td><td>9</td><td>11</td></tr>
-<tr><th scope="row">Declarações CSS próprias</th><td>6</td><td>3</td><td>5</td></tr>
+<tbody>
+<tr><th scope="row">Transferência de CSS da framework (E7)</th><td>23,7 kB</td><td>15,0 kB</td><td>5,8 kB</td></tr>
+<tr><th scope="row">Linhas HTML do cartão</th><td>7</td><td>5</td><td>5</td></tr>
+<tr><th scope="row">Linhas CSS próprio</th><td>12</td><td>10</td><td>11</td></tr>
+<tr><th scope="row">Declarações CSS próprias</th><td>6</td><td>4</td><td>5</td></tr>
 <tr><th scope="row">Regras CSS próprias</th><td>3</td><td>3</td><td>3</td></tr>
 <tr><th scope="row">Contraste do botão em repouso</th><td>6,30:1</td><td>6,30:1</td><td>6,30:1</td></tr>
-<tr><th scope="row">Estrutura visual mantida</th><td>Card com corpo interno</td><td>Callout cinzento</td><td>Cartão com sombra</td></tr>
+<tr><th scope="row">Estrutura visual mantida</th><td>Card com corpo interno</td><td>Callout com fundo branco</td><td>Cartão com sombra</td></tr>
 </tbody></table></div></section>
 <section><h2>Método e decisão</h2>
-<p>O mesmo conteúdo e ação são implementados nas três frameworks. O objetivo comum é aplicar as cores PetCare ao botão (normal e hover) e um contorno suave ao cartão, preservando a tipografia, espaçamentos, sombras e geometria nativos. O Bootstrap mantém as três regras originais da E7, incluindo os cantos arredondados.</p>
-<p>Contaram-se as linhas HTML do cartão e as linhas não vazias, declarações terminadas por ponto e vírgula e regras de cada ficheiro CSS próprio. Excluiu-se demo.css, que prepara o documento e o tema escuro. O contraste em repouso foi calculado pela fórmula WCAG para branco sobre #176B66. Não foram medidas a transferência de rede nem a acessibilidade global nesta revisão.</p>
-<p>O Foundation usa um callout com fundo cinzento; o W3.CSS conserva a sombra do cartão; o Bootstrap conserva o corpo interno e os cantos arredondados. As contagens refletem esta personalização parcial, não a reprodução de um resultado visual idêntico. O Bootstrap mantém-se como framework do sítio por já estar integrado nas grelhas, formulários e tabelas.</p>
+<p>O mesmo conteúdo e ação são implementados nas três frameworks. O objetivo comum é aplicar as cores PetCare ao botão (normal e hover) e um contorno suave ao cartão, uniformizando também o fundo branco dos três componentes na versão diurna e preservando a tipografia, espaçamentos, sombras e geometria nativos. O Bootstrap mantém as três regras originais da E7, incluindo os cantos arredondados.</p>
+<p>Contaram-se as linhas HTML do cartão e as linhas não vazias, declarações terminadas por ponto e vírgula e regras de cada ficheiro CSS próprio. Excluiu-se demo.css, que prepara o documento e o tema escuro. O contraste em repouso foi calculado pela fórmula WCAG para branco sobre #176B66. A transferência de CSS foi registada na E7 através do separador Network do Chrome DevTools, com Disable cache ativo e recarregamento da página, aplicando o filtro CSS e consultando a coluna Size de bootstrap.min.css, foundation.min.css e w3.css. Foram excluídas as folhas de estilo próprias do PetCare. Os valores apresentados correspondem aos divulgados na release E7 e não a uma nova medição da E8. A transferência pode variar consoante a compressão e as condições de rede. A acessibilidade global não foi medida nesta comparação.</p>
+<p>O Foundation usa um callout com fundo branco personalizado; o W3.CSS conserva a sombra do cartão; o Bootstrap conserva o corpo interno e os cantos arredondados. As contagens refletem esta personalização parcial, não a reprodução de um resultado visual idêntico. O Bootstrap mantém-se como framework do sítio por já estar integrado nas grelhas, formulários e tabelas.</p>
 <p>Documentação: <a href="https://getbootstrap.com/docs/5.3/components/card/">Bootstrap</a>, <a href="https://get.foundation/sites/docs/callout.html">Foundation</a> e <a href="https://www.w3schools.com/w3css/w3css_cards.asp">W3.CSS</a>.</p></section></main>
             
                     <footer>
