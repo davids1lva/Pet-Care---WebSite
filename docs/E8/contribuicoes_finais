@@ -8,75 +8,69 @@
 - **Instituição:** ISLA Gaia
 - **Etapa:** E8 — Entrega Final
 
+## Metodologia de trabalho e organização no repositório
+
+O desenvolvimento, a divisão das tarefas e os primeiros ajustes do projeto para a etapa **E8** decorreram inicialmente **fora do repositório Git**, tendo a equipa repartido os módulos, os exemplos comparativos e as melhorias técnicas antes da respetiva submissão no GitHub.
+
+Posteriormente, os ficheiros produzidos foram reunidos, submetidos à revisão final do David Silva e carregados para o repositório, onde se procedeu à consolidação do website, à publicação em ambiente externo, à execução de validações e auditorias e à organização da documentação final.
+
 ## 1. David Silva — 22606172
 
-Principal responsável pela integração, desenvolvimento e consolidação da versão final do website PetCare, com participação transversal nas diferentes áreas técnicas e documentais do projeto.
+Foco na revisão final do trabalho realizado fora do Git, integração no repositório, consolidação do website, publicação em ambiente público, validações, testes e documentação final da E8.
 
 ### Principais contribuições
 
-- Participação ativa no desenvolvimento e aperfeiçoamento das três funcionalidades JavaScript obrigatórias.
-- Integração e revisão do código desenvolvido pelos restantes elementos do grupo.
-- Reformulação da comparação das três frameworks CSS, tendo em consideração o feedback recebido na apresentação da E7.
-- Desenvolvimento e aperfeiçoamento da validação do formulário de contacto.
-- Correção do comportamento responsivo do filtro da galeria.
-- Aperfeiçoamento da versão noturna e da sua integração no menu de navegação.
-- Melhoria do design, da usabilidade e da acessibilidade do website.
-- Personalização dos cartões da equipa e dos respetivos efeitos de animação.
-- Configuração do alojamento InfinityFree e publicação do website num URL público.
-- Identificação e resolução de problemas de funcionamento após a publicação.
-- Realização das validações HTML e CSS através dos validadores W3C.
-- Realização das auditorias Lighthouse em todas as páginas do website.
-- Testes de funcionamento em computador e em dispositivos móveis reais.
-- Recolha e organização das evidências da E8.
-- Revisão do artigo académico e preparação da documentação final.
-- Integração e revisão global dos ficheiros para a entrega final.
+- Realização da revisão final dos ficheiros e módulos produzidos pela equipa antes e durante a integração no repositório.
+- Consolidação das páginas do website (`index.html`, `sobre.html`, `servicos.html`, `galeria.html`, `contactos.html`, `acessibilidade.html`, `artigo.html` e `comparacao.html`), atualização de `style.css` e `bootstrap-custom.css`, e realocação de `e8.css` para a raiz do projeto.
+- Reformulação da comparação de frameworks CSS em resposta ao feedback da apresentação da E7.
+- Configuração do alojamento no InfinityFree, publicação do website num URL público e registo das respetivas evidências (`docs/E8/URL público/`).
+- Execução de validações, auditorias Lighthouse e testes funcionais, com compilação de evidências e relatórios (`docs/E8/relatorio-validacao-E8.md`, `docs/E8/testes-javascript.md`, `docs/E8/sitemap.xml` e capturas de ecrã).
+- Atualização do `README.md`, inclusão do artigo final e respetivas figuras (`docs/E8/Artigo_IA_Acessibilidade_Web.pdf`, `imagens/artigo/*`), registo das contribuições (`docs/E8/contribuicoes_finais`) e preparação do `guiao.md`.
 
 ## 2. Diogo Barbosa — 22604476
 
-Responsável pelo desenvolvimento do componente W3.CSS e pela implementação de funcionalidades JavaScript.
+Foco na implementação do script principal de interatividade (`petcare.js`) e do exemplo comparativo com W3.CSS, com posterior revisão final e integração no repositório.
 
 ### Principais contribuições
 
-- Desenvolvimento do ficheiro `comparacao/w3.html`.
-- Personalização do componente W3.CSS através do ficheiro `comparacao/w3-custom.css`.
-- Desenvolvimento do ficheiro `petcare.js`, que integra a validação do formulário, o filtro da galeria, o alternador de tema e o menu móvel.
+- Implementação do ficheiro `petcare.js` com a lógica JavaScript do website, submetido para o repositório na fase de integração.
+- Criação da página `comparacao/w3.html` e da folha de estilos `comparacao/w3-custom.css`.
+- Participação na estruturação das secções de comparação de frameworks em `comparacao.html` e em ajustes pontuais em `index.html` e `style.css` em etapas anteriores.
 
 ## 3. Diogo Silva — 22605781
 
-Responsável pelo desenvolvimento da folha de estilos da E8 e pela implementação do componente Foundation.
+Foco na criação da folha de estilos da E8 e do exemplo comparativo com Foundation, com posterior revisão final e integração no repositório.
 
 ### Principais contribuições
 
-- Desenvolvimento do ficheiro `e8.css`.
-- Estilização das funcionalidades introduzidas na E8.
-- Desenvolvimento do ficheiro `comparacao/foundation.html`.
-- Personalização do componente Foundation através do ficheiro `comparacao/foundation-custom.css`.
+- Criação inicial da folha de estilos `comparacao/e8.css` (posteriormente movida para `e8.css`) com regras para tema escuro, validação de formulários e ajustes de *layout*.
+- Criação da página `comparacao/foundation.html` e da folha de estilos `comparacao/foundation-custom.css` (incluindo estilos para *callouts* e botões).
+- Estruturação inicial de `comparacao.html` na etapa de comparação e contributos anteriores nas páginas `sobre.html` e `servicos.html`.
 
 ## 4. Rafael Guimarães — 22604812
 
-Responsável pelo desenvolvimento dos estilos comuns aos exemplos da comparação e pela implementação e personalização dos componentes Bootstrap.
+Foco nos estilos comuns da secção comparativa e na implementação e personalização dos componentes Bootstrap, com posterior revisão final e integração no repositório.
 
 ### Principais contribuições
 
-- Desenvolvimento do ficheiro `comparacao/demo.css`.
-- Desenvolvimento do ficheiro `comparacao/bootstrap.html`.
-- Personalização do componente Bootstrap através do ficheiro `comparacao/bootstrap-custom.css`.
-- Personalização dos componentes Bootstrap utilizados no website.
+- Criação de `comparacao/demo.css` com os estilos comuns aos exemplos de comparação de frameworks.
+- Criação da página `comparacao/bootstrap.html` e da folha de estilos `comparacao/bootstrap-custom.css` (incluindo estilos para botões e cartões).
+- Participação na atualização de `comparacao.html` e em melhorias anteriores nas páginas `contactos.html` e `galeria.html`.
 
 ## 5. Resumo das contribuições
 
 | Elemento | Principais responsabilidades |
 |---|---|
-| David Silva | Desenvolvimento transversal, integração técnica, correções, acessibilidade, testes, alojamento, publicação e documentação final |
-| Diogo Barbosa | W3.CSS e desenvolvimento JavaScript |
-| Diogo Silva | Folha de estilos E8 e Foundation |
-| Rafael Guimarães | Estilos comuns da comparação e Bootstrap |
+| David Silva | Revisão final, integração no repositório, consolidação do website, publicação no InfinityFree, validações/Lighthouse, relatórios e documentação final |
+| Diogo Barbosa | Implementação de `petcare.js` e exemplo comparativo com W3.CSS (`w3.html` e `w3-custom.css`) |
+| Diogo Silva | Criação inicial de `e8.css` e exemplo comparativo com Foundation (`foundation.html` e `foundation-custom.css`) |
+| Rafael Guimarães | Estilos comuns (`demo.css`) e exemplo/personalização com Bootstrap (`bootstrap.html` e `bootstrap-custom.css`) |
 
 ## 6. Considerações finais
 
-A distribuição de tarefas permitiu que cada elemento contribuísse para áreas específicas do projeto.
+O trabalho para a etapa **E8** combinou a produção prévia repartida fora do Git com uma fase de revisão final pelo David Silva, carregamento, integração, validação e documentação no repositório.
 
-O trabalho desenvolvido permitiu consolidar as etapas anteriores, corrigir os problemas identificados durante a apresentação da E7 e implementar os requisitos técnicos da E8, culminando na publicação do website e na realização das respetivas validações e auditorias.
+Este fluxo permitiu responder ao feedback da **E7**, estabilizar a aplicação, disponibilizar o website num URL público e documentar os resultados das validações e auditorias realizadas.
 
 ---
 
