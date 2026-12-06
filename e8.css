@@ -74,6 +74,11 @@ html.tema-escuro :focus-visible { outline: 3px solid #81d1c1; outline-offset: 3p
 html.tema-escuro .erro-campo { color: #ffb4b4; }
 html.tema-escuro [aria-invalid="true"] { border-color: #ffb4b4 !important; }
 
+html:not(.tema-escuro) .cabecalho-site #menu-principal a[aria-current="page"] {
+    text-decoration: underline !important;
+    text-underline-offset: 4px;
+}
+
 /* E8 — contraste e identificação da página no tema noturno. */
 html.tema-escuro .cabecalho-site #menu-principal a[aria-current="page"] {
     background: #81d1c1;
@@ -265,5 +270,26 @@ html.tema-escuro #tema:hover {
     .cabecalho-site #menu-principal,
     html.tema-escuro .cabecalho-site #menu-principal {
         max-height: calc(100dvh - 76px);
+    }
+
+    .cabecalho-site #menu-principal {
+        padding: 0.4rem 1rem 1rem;
+        font-size: 0.82rem;
+        border-top: 1px solid rgba(201, 221, 214, 0.6);
+    }
+
+    .cabecalho-site #menu-principal ul {
+        gap: 0.25rem;
+    }
+
+    .cabecalho-site #menu-principal li {
+        padding-bottom: 0.25rem;
+        border-bottom: 1px solid rgba(201, 221, 214, 0.6);
+    }
+
+    .cabecalho-site #menu-principal li a {
+        padding: 0.45rem 0.85rem;
+        justify-content: center;
+        text-align: center;
     }
 }
